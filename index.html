@@ -234,26 +234,24 @@
   }
   .hero-facts{list-style:none;padding-left:0;margin-left:0}
 
-  .hero-book{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;min-height:0}
-  .book-frame{
-    position:relative;width:fit-content;margin:0 auto;padding:16px 16px 0;border-radius:8px;
+  .hero-emblem{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;min-height:0}
+
+  /* 대문 엠블럼 — 네이비 바탕에 월계관과 연구소 이름(정사각형 로고) */
+  .emblem-frame{
+    position:relative;width:clamp(268px,31vw,428px);margin:0 auto;border-radius:10px;
   }
-  .book-frame::before{
-    content:"";position:absolute;inset:0;border:1px solid var(--gold-light);border-radius:8px;
-    transform:translate(13px,15px);
+  .emblem-frame::before{
+    content:"";position:absolute;inset:0;border:1px solid var(--gold-light);border-radius:10px;
+    transform:translate(14px,16px);
   }
-  .book-img{
-    position:relative;width:372px;max-width:100%;height:auto;border-radius:5px;
-    box-shadow:var(--shadow-book);background:#fff;
+  .emblem-img{
+    position:relative;display:block;width:100%;height:auto;border-radius:10px;
+    box-shadow:0 0 0 1px rgba(216,184,126,.5), 0 34px 54px -30px rgba(9,30,62,.55), 0 10px 22px -14px rgba(9,30,62,.32);
+    background:#0B2D5E;
   }
-  .book-badge{
-    position:absolute;right:-6px;top:-14px;z-index:2;
-    background:var(--gold-ink);color:#fff;font-size:.76rem;font-weight:800;letter-spacing:.12em;
-    padding:9px 15px;border-radius:999px;box-shadow:0 12px 22px -14px rgba(146,105,45,.95);
-  }
-  .book-cap{
+  .emblem-cap{
     position:relative;margin:0;text-align:center;font-size:.82rem;color:var(--ink-3);
-    letter-spacing:.1em;
+    letter-spacing:.14em;
   }
 
   /* ---------- section base ---------- */
@@ -473,9 +471,9 @@
     .site-header.open .header-tel{width:100%;justify-content:center;height:52px}
 
     .hero-in{grid-template-columns:1fr;gap:34px}
-    .hero-book{order:-1;justify-content:center}
-    .book-img{width:262px}
-    .book-cap{display:none}
+    .hero-emblem{order:-1;justify-content:center}
+    .emblem-frame{width:min(280px,60vw)}
+    .emblem-cap{display:none}
     .intro-grid,.dir-grid,.faq-wrap,.contact-in{grid-template-columns:1fr}
     .lecture-head{grid-template-columns:1fr;gap:14px}
     .tabs{grid-template-columns:1fr;gap:22px}
@@ -513,10 +511,8 @@
     .btn{min-height:54px;width:100%}
     .hero-cta{width:100%}
     .hero-cta .btn{flex:1 1 100%}
-    .book-img{width:224px}
-    .book-frame{padding:10px 10px 0}
-    .book-frame::before{transform:translate(9px,10px)}
-    .book-badge{top:-10px;right:-2px;font-size:.7rem;padding:7px 12px}
+    .emblem-frame{width:min(250px,62vw)}
+    .emblem-frame::before{transform:translate(9px,10px)}
     .contact{border-radius:16px;padding:26px 22px}
     .contact-actions .btn{width:100%}
     .quick{grid-template-columns:1fr}
@@ -608,13 +604,12 @@
         </ul>
       </div>
 
-      <div class="hero-book">
-        <div class="book-frame">
-          <span class="book-badge">대표 도서</span>
-          <img class="book-img" src="images/cover.jpg" width="640" height="1080"
-               alt="도서 표지 — 돌아보니, 내 삶도 오디세이였다: 영화로 만나는 시니어 인문학" />
+      <div class="hero-emblem">
+        <div class="emblem-frame">
+          <img class="emblem-img" src="images/hero-logo.jpg" width="500" height="500"
+               alt="시니어인문학연구소 엠블럼 — 월계관과 연구소 이름" />
         </div>
-        <p class="book-cap">유페이퍼</p>
+        <p class="emblem-cap">SENIOR HUMANITIES INSTITUTE</p>
       </div>
     </div>
   </section>
